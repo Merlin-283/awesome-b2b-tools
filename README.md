@@ -32,6 +32,15 @@ A curated list of battle-tested B2B tools, AI agents, and automation platforms f
 
 ---
 
+### 🔵 [Autotouch AI](https://www.autotouch.ai)
+* **Best for:** B2B sales teams running AI-researched outbound across email, LinkedIn, and phone.
+* **Why it matters:** Combines Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel sequences (including a 6-line parallel and power dialer), 2-way Attio/HubSpot sync, and a hosted MCP server in one workspace so reps review every message before it goes out.
+* **Key Specs:**
+  * **Free Trial:** 50 free credits + live interactive demo.
+  * **Paid:** Starter $299/mo (1 seat, 5,000 credits); Growth from $599/mo (2 seats, 12,000 credits).
+  * **Integrations:** Attio, HubSpot, Chrome Extension, Streamable HTTP MCP (`https://app.autotouch.ai/api/connected-apps/mcp`).
+* **Best Use Case:** Building enriched target account tables and launching coordinated email, LinkedIn, and call sequences with full rep control.
+
 ## 2. Document & Contract Management
 
 ### 🔵 [Lemon Squeezy](https://www.lemonsqueezy.com)
